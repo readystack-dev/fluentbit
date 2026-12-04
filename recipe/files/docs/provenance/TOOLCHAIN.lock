@@ -24,6 +24,16 @@
       "min_version": "2.1.28+dfsg1-5ubuntu3.2",
       "package": "libsasl2-modules-db",
       "reason": "USN-9275-1: libsasl2-modules-db 2.1.28+dfsg1-5ubuntu3.1 -> 2.1.28+dfsg1-5ubuntu3.2"
+    },
+    {
+      "min_version": "3.0.13-0ubuntu3.18",
+      "package": "libssl3t64",
+      "reason": "USN-9466-1: libssl3t64 3.0.13-0ubuntu3.17 -> 3.0.13-0ubuntu3.18"
+    },
+    {
+      "min_version": "3.0.13-0ubuntu3.18",
+      "package": "openssl",
+      "reason": "USN-9466-1: openssl 3.0.13-0ubuntu3.17 -> 3.0.13-0ubuntu3.18"
     }
   ],
   "binaries_from_component_images": [],
@@ -35,7 +45,7 @@
     }
   ],
   "build_method": "source-rebuild-c",
-  "chain_id": 1369,
+  "chain_id": 1462,
   "dep_bumps": [],
   "expected_residuals": [],
   "images": [
@@ -105,9 +115,9 @@
     "install_prefix": "/fluent-bit",
     "ref": "v5.2.0",
     "repo": "https://github.com/fluent/fluent-bit",
-    "source_date_epoch": 1796191670,
+    "source_date_epoch": 1796335248,
     "source_date_epoch_basis": "release-cut",
-    "source_date_epoch_provenance": "the time release v5.2.0-CE-ubuntu24.04-r3 was cut (2026-12-02T06:07:50Z), by scripts/rerelease-agenda.py: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit e0149076aeff, dated 2026-11-09T01:39:57Z (source.commit_epoch).",
+    "source_date_epoch_provenance": "the time release v5.2.0-CE-ubuntu24.04-r4 was cut (2026-12-03T22:00:48Z), by scripts/rerelease-agenda.py: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit e0149076aeff, dated 2026-11-09T01:39:57Z (source.commit_epoch).",
     "source_prep": [
       "sed -i '/^message(STATUS \"Git hash: /i set(FLB_GIT_HASH \"@COMMIT@\")' CMakeLists.txt && grep -qF 'set(FLB_GIT_HASH \"@COMMIT@\")' CMakeLists.txt"
     ],
