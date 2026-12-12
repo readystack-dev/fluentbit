@@ -1,4 +1,4 @@
-# Provenance — Fluent Bit (`v5.2.0-CE-ubuntu24.04-r4`)
+# Provenance — Fluent Bit (`v5.2.0-CE-ubuntu24.04-r5`)
 
 Every item below is copied from a record in this archive; the record is named in brackets.
 
@@ -13,24 +13,24 @@ Every item below is copied from a record in this archive; the record is named in
 
 - Method: `source-rebuild-c`; base image `scratch + a chiselled Ubuntu 24.04 runtime (vendored/chisel/slices.txt, packages.tsv)`
 - Compiled with `--network=none` from vendored source, dependencies and base images; BuildKit pinned to `moby/buildkit:v0.31.2` (shipped in `toolchain/`).
-- SOURCE_DATE_EPOCH: `1796335248` [`SOURCE_DATE_EPOCH.txt`]
+- SOURCE_DATE_EPOCH: `1796972607` [`SOURCE_DATE_EPOCH.txt`]
 - Frozen inputs: [`docs/provenance/FREEZE_MANIFEST.json`], build recipe: [`docs/provenance/BUILD_RECIPE.json`].
 
 ## Output
 
-- Published image: `readystack/fluentbit:v5.2.0-CE-ubuntu24.04-r4` — index digest `sha256:5ec1f827d62530e718942ea947ab8f26b0b43b18bd37d1052b65ab36059a31ff` [`docs/provenance/LOCKED_DIGEST.txt`]
-- linux/amd64 image digest `sha256:63aa7113a486e61ce387aad9fb3b38eca502bebb8014a1da847dda0b4bc588fe` — reproduced from this archive before publishing [`docs/provenance/REPRO_VERIFICATION.json`].
+- Published image: `readystack/fluentbit:v5.2.0-CE-ubuntu24.04-r5` — index digest `sha256:bd6fc85122acdd3e621b36b9305c93e2b1b8480717b24c21ce98d48e5a06ba49` [`docs/provenance/LOCKED_DIGEST.txt`]
+- linux/amd64 image digest `sha256:7ff411973db5022500f25effbc749770a9ec1c7f2c7e2b061f847451fc438d1d` — reproduced from this archive before publishing [`docs/provenance/REPRO_VERIFICATION.json`].
 
 ## Attestations and signature
 
 - SBOM + SLSA provenance attached to the image: attached: an SPDX SBOM and SLSA v1 provenance [`docs/provenance/SCOUT_VERDICT.json`]
-- cosign signature by the ReadyStack release key: verified before publishing. Check it: `cosign verify --key https://readystack.dev/keys/cosign.pub readystack/fluentbit:v5.2.0-CE-ubuntu24.04-r4`
+- cosign signature by the ReadyStack release key: verified before publishing. Check it: `cosign verify --key https://readystack.dev/keys/cosign.pub readystack/fluentbit:v5.2.0-CE-ubuntu24.04-r5`
 
 ## Pinned inputs, and why
 
-- 27 pinned inputs, each with where it came from, why this one, how it was checked and when it was decided: `docs/PINS.md` [`docs/provenance/PINS.json`] (upstream source 2, base and build images 3, image digests 2, dependency versions readystack sets 7, pins in the kit's dockerfiles 5, readystack's build engine 6, dependencies upstream chose 2).
+- 29 pinned inputs, each with where it came from, why this one, how it was checked and when it was decided: `docs/PINS.md` [`docs/provenance/PINS.json`] (upstream source 2, base and build images 3, image digests 2, dependency versions readystack sets 9, pins in the kit's dockerfiles 5, readystack's build engine 6, dependencies upstream chose 2).
 
 ## Build trail
 
-- How this release passed through the ReadyStack harness, record by record (every chain, drive, stage, review round, defect and check, each naming the record it is copied from): `ReadyStack-fluentbit-v5.2.0-CE-ubuntu24.04-r4.trail.json`, published beside this archive and signed with the release key (`ReadyStack-fluentbit-v5.2.0-CE-ubuntu24.04-r4.trail.json.sigstore`), and readable at https://readystack.dev/products/fluentbit/trail/v5.2.0-CE-ubuntu24.04-r4.
+- How this release passed through the ReadyStack harness, record by record (every chain, drive, stage, review round, defect and check, each naming the record it is copied from): `ReadyStack-fluentbit-v5.2.0-CE-ubuntu24.04-r5.trail.json`, published beside this archive and signed with the release key (`ReadyStack-fluentbit-v5.2.0-CE-ubuntu24.04-r5.trail.json.sigstore`), and readable at https://readystack.dev/products/fluentbit/trail/v5.2.0-CE-ubuntu24.04-r5.
 
